@@ -101,10 +101,40 @@ I'm **Asmaa Ibrahim**, an AI Engineer with a background in Communication and Inf
 
 <div align="center">
 
-### 01 · Computer Vision
+### 01 · RAG & Large Language Models
+
+<a href="https://github.com/engasmaaibrahim/Doc-IQ">
+<img src="https://img.shields.io/badge/DocIQ-RAG%20Document%20Assistant-0F2942?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+</a>
+
+**Chat with Your Documents**
+
+A real-time PDF assistant powered by open-source LLMs and vector search. Enables users to upload PDF documents and interact with their content through semantic search and contextual question answering.
+
+`Python` `LLaMA 3` `LangChain` `Qdrant` `BGE Embeddings` `Streamlit`
+
+---
+
+### 02 · Generative AI & Intelligent Applications
+
+<a href="https://github.com/engasmaaibrahim/AI-Powered-Personal-Assistant">
+<img src="https://img.shields.io/badge/AI%20Personal%20Assistant-Generative%20AI-0F2942?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+</a>
+
+**AI-Powered Personal Assistant for Mobile Applications**
+
+An intelligent mobile assistant integrating NLP, LLMs, and automation to perform everyday tasks through voice and text commands.
+
+Features include email automation, Google Calendar management, YouTube summarization, OCR, image generation, and personalized interactions.
+
+`Python` `Llama 3` `Groq` `FastAPI` `Flutter` `Firebase`
+
+---
+
+### 03 · Computer Vision
 
 <a href="https://github.com/engasmaaibrahim/Volume-Hand-Control">
-<img src="https://img.shields.io/badge/Volume%20Hand%20Control-0F2942?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Volume%20Hand%20Control-Computer%20Vision-0F2942?style=for-the-badge&logo=github&logoColor=38BDF8"/>
 </a>
 
 **Real-Time Hand Gesture Recognition**
@@ -115,7 +145,7 @@ A computer vision application that uses hand gestures to control system volume.
 
 ---
 
-### 02 · Recommendation Systems
+### 04 · Recommendation Systems
 
 <a href="https://github.com/engasmaaibrahim/Movie-Recommendation-System">
 <img src="https://img.shields.io/badge/Movie%20Recommendation%20System-0F2942?style=for-the-badge&logo=github&logoColor=38BDF8"/>
@@ -125,11 +155,11 @@ A computer vision application that uses hand gestures to control system volume.
 
 A recommendation system designed to suggest movies based on user preferences and data-driven techniques.
 
-`Python` `Machine Learning` `Recommendation Systems`
+`Python` `Machine Learning`
 
 ---
 
-### 03 · Predictive Machine Learning
+### 05 · Predictive Machine Learning
 
 <a href="https://github.com/engasmaaibrahim/Medical-Insurance-Cost-Prediction">
 <img src="https://img.shields.io/badge/Medical%20Insurance%20Cost%20Prediction-0F2942?style=for-the-badge&logo=github&logoColor=38BDF8"/>
@@ -143,7 +173,7 @@ A predictive modeling project focused on estimating medical insurance costs usin
 
 ---
 
-### 04 · Classification
+### 06 · Classification
 
 <a href="https://github.com/engasmaaibrahim/Diabetes-Prediction">
 <img src="https://img.shields.io/badge/Diabetes%20Prediction-0F2942?style=for-the-badge&logo=github&logoColor=38BDF8"/>
@@ -157,7 +187,7 @@ A machine learning project focused on predicting diabetes using classification t
 
 ---
 
-### 05 · Unsupervised Learning
+### 07 · Unsupervised Learning
 
 <a href="https://github.com/engasmaaibrahim/Iris-using-GMM">
 <img src="https://img.shields.io/badge/Iris%20Classification%20using%20GMM-0F2942?style=for-the-badge&logo=github&logoColor=38BDF8"/>
@@ -176,7 +206,6 @@ An implementation of Gaussian Mixture Models for clustering and analysis using t
 <img src="https://img.shields.io/badge/Explore%20All%20Repositories-101827?style=for-the-badge&logo=github&logoColor=38BDF8"/>
 </a>
 </p>
-
 ---
 
 <!-- ================= GITHUB ANALYTICS ================= -->
