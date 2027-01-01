@@ -1,7 +1,7 @@
-
+ 
 <!-- ================= HEADER ================= -->
 
-<div align="center">GitHub Analytics
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:101827,50:1E3A5F,100:38BDF8&text=Asmaa%20Ibrahim&fontColor=E0F2FE&fontSize=48&fontAlignY=38&desc=AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20NLP%20%7C%20LLM%20Security&descAlignY=60&descSize=15" width="100%"/>
 
@@ -171,10 +171,17 @@ An implementation of Gaussian Mixture Models for clustering and analysis using t
 
 </div>
 
+<p align="center">
+<a href="https://github.com/engasmaaibrahim?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20All%20Repositories-101827?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+</a>
+</p>
+
 ---
 
+<!-- ================= GITHUB ANALYTICS ================= -->
 
-<h2>📊 GitHub Analytics</h2>
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -191,16 +198,17 @@ src="https://streak-stats.demolab.com?user=engasmaaibrahim&hide_border=true&back
 
 </div>
 
-
 ---
 
-<!-- ================= TROPHIES ================= -->
+<!-- ================= GITHUB ACHIEVEMENTS ================= -->
 
 ## 🏆 GitHub Achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=engasmaaibrahim&no-frame=true&no-bg=true&margin-w=10&column=6&title_color=38BDF8&icon_color=7DD3FC&text_color=C9D1D9" width="100%"/>
+<a href="https://gh-stats.com">
+<img src="https://gh-stats.com/api/engasmaaibrahim/grade.svg" alt="GitHub Rank Card"/>
+</a>
 
 </div>
 
@@ -215,6 +223,8 @@ src="https://streak-stats.demolab.com?user=engasmaaibrahim&hide_border=true&back
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=engasmaaibrahim&bg_color=101827&color=C9D1D9&line=38BDF8&point=7DD3FC&area=true&hide_border=true" width="100%"/>
 
 </div>
+
+---
 
 <!-- ================= CONTRIBUTION SNAKE ================= -->
 
