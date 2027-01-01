@@ -1,7 +1,7 @@
 
 <!-- ================= HEADER ================= -->
 
-<div align="center">
+<div align="center">GitHub Analytics
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:101827,50:1E3A5F,100:38BDF8&text=Asmaa%20Ibrahim&fontColor=E0F2FE&fontSize=48&fontAlignY=38&desc=AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20NLP%20%7C%20LLM%20Security&descAlignY=60&descSize=15" width="100%"/>
 
@@ -173,19 +173,24 @@ An implementation of Gaussian Mixture Models for clustering and analysis using t
 
 ---
 
-## 📊 GitHub Analytics
+
+<h2>📊 GitHub Analytics</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=engasmaaibrahim&show_icons=true&hide_border=true&bg_color=101827&title_color=38BDF8&icon_color=7DD3FC&text_color=C9D1D9&rank_icon=github&include_all_commits=true"/>
+<img width="49%"
+src="https://github-stats-extended.vercel.app/api?username=engasmaaibrahim&show_icons=true&hide_border=true&bg_color=101827&title_color=38BDF8&icon_color=7DD3FC&text_color=C9D1D9&rank_icon=github"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=engasmaaibrahim&layout=compact&hide_border=true&bg_color=101827&title_color=38BDF8&text_color=C9D1D9&langs_count=8"/>
+<img width="49%"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=engasmaaibrahim&layout=compact&hide_border=true&bg_color=101827&title_color=38BDF8&text_color=C9D1D9&langs_count=8"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=engasmaaibrahim&hide_border=true&background=101827&ring=38BDF8&fire=7DD3FC&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8"/>
+<img width="75%"
+src="https://streak-stats.demolab.com?user=engasmaaibrahim&hide_border=true&background=101827&ring=38BDF8&fire=7DD3FC&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8"/>
 
 </div>
+
 
 ---
 
